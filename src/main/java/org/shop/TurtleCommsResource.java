@@ -19,8 +19,8 @@ public class TurtleCommsResource {
     @Produces(MediaType.APPLICATION_JSON)
     public Response receiveInstruction(TurtleInstruction instruction) {
         // Log the incoming command for the HAL8000 logs
-        LOG.infof("Processing instruction: %s with value %d", 
-                  instruction.action, instruction.value);
+        LOG.infof("Processing instruction: seq: %s, instruction:  %s, checksum:  %s", 
+                  instruction.seq, instruction.instruction, instruction.checksum );
 
         // Logic to interface with the turtle hardware would go here
         
